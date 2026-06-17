@@ -48,13 +48,13 @@ img{
     align-items: center;
     gap: 10px;
 }
-search button{
+.search button{
     padding: 5px 10px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
 }
-search button:hover{
+.search button:hover{
     background-color: #333;
     color: white;
     font-weight: bold; 
@@ -133,4 +133,187 @@ search button:hover{
     padding: 10px;
     margin-top: 20px;
     flex-direction: column;
+}
+
+
+@media (max-width:1024px){
+
+    header{
+        padding:10px 20px;
+    }
+
+    .nav{
+        gap:40px;
+    }
+
+    .nav li a{
+        font-size:18px;
+    }
+
+    .items{
+        flex-wrap:wrap;
+        gap:20px;
+        justify-content:center;
+    }
+
+    .item{
+        width:180px;
+    }
+
+    .main h1{
+        font-size:40px;
+        text-align:center;
+    }
+
+    .main p{
+        font-size:18px;
+    }
+
+}
+@media (max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    .nav{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:25px;
+    }
+
+    .search{
+        width:100%;
+        justify-content:center;
+    }
+
+    .search input{
+        width:220px;
+        padding:8px;
+    }
+
+    .contact{
+        width:100%;
+        display:flex;
+        justify-content:center;
+    }
+
+    .main{
+        height:500px;
+        text-align:center;
+        padding:20px;
+    }
+
+    .main h1{
+        font-size:34px;
+    }
+
+    .main p{
+        font-size:18px;
+    }
+
+    .items{
+        flex-wrap:wrap;
+        gap:20px;
+        justify-content:center;
+    }
+
+    .item{
+        width:180px;
+    }
+
+    .footer{
+        padding:20px;
+        text-align:center;
+    }
+
+}
+@media (max-width:376px){
+
+    header{
+        flex-direction:column;
+        padding:15px;
+        gap:15px;
+    }
+
+    .logo img{
+        width:60px;
+        height:60px;
+    }
+
+    .nav{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    .nav li a{
+        font-size:18px;
+    }
+
+    .search{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .search input{
+        width:90%;
+        padding:10px;
+    }
+
+    .search button{
+        width:90%;
+        padding:10px;
+    }
+
+    .contact{
+        width:100%;
+    }
+
+    .contact button{
+        width:90%;
+        padding:10px;
+    }
+
+    .main{
+        height:350px;
+        padding:20px;
+        text-align:center;
+    }
+
+    .main h1{
+        font-size:28px;
+    }
+
+    .main p{
+        font-size:16px;
+    }
+
+    .features{
+        font-size:28px;
+    }
+
+    .items{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .item{
+        width:90%;
+    }
+
+    .footer{
+        padding:20px;
+    }
+
+    .footer h3{
+        font-size:18px;
+    }
+
+    .footer p{
+        font-size:14px;
+    }
+
 }
